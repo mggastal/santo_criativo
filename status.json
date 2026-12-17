@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-17T16:55:45+00:00",
+ "gerado": "2026-12-17T21:30:13+00:00",
  "clientes": [
   {
    "repo": "santo_mci",
@@ -8,7 +8,7 @@
    "logo": "logos/santo_mci.png",
    "cor": "#EEAD2D",
    "dash": "https://mggastal.github.io/santo_mci/",
-   "commit": "2026-12-17T15:12:27Z",
+   "commit": "2026-12-17T19:48:28Z",
    "meta": {
     "desde": "2026-01-21",
     "ate": "2026-12-16",
@@ -203,7 +203,7 @@
    "logo": "logos/santo_polvo.png",
    "cor": "#7c3aed",
    "dash": "https://mggastal.github.io/santo_polvo/",
-   "commit": "2026-12-17T15:54:55Z",
+   "commit": "2026-12-17T20:40:04Z",
    "meta": {
     "desde": "2026-01-21",
     "ate": "2026-12-16",
@@ -1010,7 +1010,7 @@
    "logo": "logos/santo_bemmequer.png",
    "cor": "#00bfd9",
    "dash": "https://mggastal.github.io/santo_bemmequer/",
-   "commit": "2026-12-17T15:12:27Z",
+   "commit": "2026-12-17T19:48:32Z",
    "meta": {
     "desde": "2026-01-28",
     "ate": "2026-07-31",
