@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-20T22:48:52+00:00",
+ "gerado": "2026-12-21T02:39:55+00:00",
  "clientes": [
   {
    "repo": "santo_mci",
@@ -8,7 +8,7 @@
    "logo": "logos/santo_mci.png",
    "cor": "#EEAD2D",
    "dash": "https://mggastal.github.io/santo_mci/",
-   "commit": "2026-12-20T22:34:14Z",
+   "commit": "2026-12-21T02:20:18Z",
    "meta": {
     "desde": "2026-01-24",
     "ate": "2026-12-19",
@@ -203,7 +203,7 @@
    "logo": "logos/santo_polvo.png",
    "cor": "#7c3aed",
    "dash": "https://mggastal.github.io/santo_polvo/",
-   "commit": "2026-12-20T22:36:37Z",
+   "commit": "2026-12-21T02:24:10Z",
    "meta": {
     "desde": "2026-01-24",
     "ate": "2026-12-19",
@@ -398,7 +398,7 @@
    "logo": "logos/santo_lunar.png",
    "cor": "#EA8425",
    "dash": "https://mggastal.github.io/santo_lunar/",
-   "commit": "2026-12-20T01:10:27Z",
+   "commit": "2026-12-21T02:21:20Z",
    "meta": {
     "desde": "2026-03-19",
     "ate": "2026-12-10",
@@ -593,7 +593,7 @@
    "logo": "logos/santo_lume.png",
    "cor": "#014BA0",
    "dash": "https://mggastal.github.io/santo_lume/",
-   "commit": "2026-12-20T19:26:57Z",
+   "commit": "2026-12-20T23:43:52Z",
    "meta": {
     "desde": "2025-01-03",
     "ate": "2026-12-08",
@@ -815,7 +815,7 @@
    "logo": "logos/santo_gc2.png",
    "cor": "#04979E",
    "dash": "https://mggastal.github.io/santo_gc2/",
-   "commit": "2026-12-20T01:13:40Z",
+   "commit": "2026-12-21T02:22:06Z",
    "meta": {
     "desde": "2026-08-20",
     "ate": "2026-08-24",
@@ -1010,7 +1010,7 @@
    "logo": "logos/santo_bemmequer.png",
    "cor": "#00bfd9",
    "dash": "https://mggastal.github.io/santo_bemmequer/",
-   "commit": "2026-12-20T22:34:15Z",
+   "commit": "2026-12-21T02:20:26Z",
    "meta": {
     "desde": "2026-01-28",
     "ate": "2026-07-31",
