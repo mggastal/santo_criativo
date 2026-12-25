@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-25T15:11:18+00:00",
+ "gerado": "2026-12-25T20:52:05+00:00",
  "clientes": [
   {
    "repo": "santo_mci",
@@ -8,35 +8,35 @@
    "logo": "logos/santo_mci.png",
    "cor": "#EEAD2D",
    "dash": "https://mggastal.github.io/santo_mci/",
-   "commit": "2026-12-25T14:53:59Z",
+   "commit": "2026-12-25T20:39:23Z",
    "meta": {
     "desde": "2026-01-29",
     "ate": "2026-12-24",
     "ultimo_gasto": "2026-12-24",
     "total": {
-     "spend": 8231.57,
+     "spend": 8231.6,
      "leads": 1212,
      "cpl": 6.79,
-     "imp": 912399
+     "imp": 912403
     },
     "ref": "2026-12-24",
     "d1": {
-     "spend": 12.26,
+     "spend": 12.29,
      "leads": 7,
-     "cpl": 1.75
+     "cpl": 1.76
     },
     "d7": {
-     "spend": 88.1,
+     "spend": 88.13,
      "leads": 20,
      "cpl": 4.41
     },
     "d14": {
-     "spend": 137.65,
+     "spend": 137.68,
      "leads": 29,
      "cpl": 4.75
     },
     "d30": {
-     "spend": 203.45,
+     "spend": 203.48,
      "leads": 51,
      "cpl": 3.99
     },
@@ -188,7 +188,7 @@
      },
      {
       "d": "2026-12-24",
-      "s": 12.26,
+      "s": 12.29,
       "c": 7
      }
     ],
@@ -203,35 +203,35 @@
    "logo": "logos/santo_polvo.png",
    "cor": "#7c3aed",
    "dash": "https://mggastal.github.io/santo_polvo/",
-   "commit": "2026-12-25T14:57:00Z",
+   "commit": "2026-12-25T20:43:03Z",
    "meta": {
     "desde": "2026-01-29",
     "ate": "2026-12-24",
     "ultimo_gasto": "2026-12-24",
     "total": {
-     "spend": 14227.47,
+     "spend": 14227.53,
      "leads": 844,
      "cpl": 16.86,
-     "imp": 1002277
+     "imp": 1002281
     },
     "ref": "2026-12-24",
     "d1": {
-     "spend": 34.08,
+     "spend": 34.14,
      "leads": 2,
-     "cpl": 17.04
+     "cpl": 17.07
     },
     "d7": {
-     "spend": 280.54,
+     "spend": 280.6,
      "leads": 14,
      "cpl": 20.04
     },
     "d14": {
-     "spend": 553.5,
+     "spend": 553.56,
      "leads": 25,
      "cpl": 22.14
     },
     "d30": {
-     "spend": 1090.11,
+     "spend": 1090.17,
      "leads": 50,
      "cpl": 21.8
     },
@@ -383,7 +383,7 @@
      },
      {
       "d": "2026-12-24",
-      "s": 34.08,
+      "s": 34.14,
       "c": 2
      }
     ],
@@ -593,7 +593,7 @@
    "logo": "logos/santo_lume.png",
    "cor": "#014BA0",
    "dash": "https://mggastal.github.io/santo_lume/",
-   "commit": "2026-12-25T10:52:27Z",
+   "commit": "2026-12-25T17:52:18Z",
    "meta": {
     "desde": "2025-01-04",
     "ate": "2026-12-08",
@@ -1010,7 +1010,7 @@
    "logo": "logos/santo_bemmequer.png",
    "cor": "#00bfd9",
    "dash": "https://mggastal.github.io/santo_bemmequer/",
-   "commit": "2026-12-25T14:54:01Z",
+   "commit": "2026-12-25T20:39:36Z",
    "meta": {
     "desde": "2026-01-30",
     "ate": "2026-07-31",
@@ -2402,7 +2402,7 @@
    "logo": "",
    "cor": "#ea580c",
    "dash": "https://mggastal.github.io/santo_girao/",
-   "commit": "2026-12-24T16:01:03Z",
+   "commit": "2026-12-25T16:09:00Z",
    "meta": {
     "desde": "2025-09-16",
     "ate": "2026-08-10",
