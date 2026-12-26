@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-26T09:03:54+00:00",
+ "gerado": "2026-12-26T15:54:29+00:00",
  "clientes": [
   {
    "repo": "santo_mci",
@@ -8,35 +8,35 @@
    "logo": "logos/santo_mci.png",
    "cor": "#EEAD2D",
    "dash": "https://mggastal.github.io/santo_mci/",
-   "commit": "2026-12-26T07:25:53Z",
+   "commit": "2026-12-26T14:58:52Z",
    "meta": {
     "desde": "2026-01-30",
     "ate": "2026-12-25",
     "ultimo_gasto": "2026-12-25",
     "total": {
-     "spend": 8133.55,
+     "spend": 8133.56,
      "leads": 1199,
      "cpl": 6.78,
-     "imp": 902706
+     "imp": 902713
     },
     "ref": "2026-12-25",
     "d1": {
-     "spend": 11.13,
+     "spend": 11.14,
      "leads": 5,
      "cpl": 2.23
     },
     "d7": {
-     "spend": 85.91,
+     "spend": 85.92,
      "leads": 24,
      "cpl": 3.58
     },
     "d14": {
-     "spend": 148.81,
+     "spend": 148.82,
      "leads": 34,
      "cpl": 4.38
     },
     "d30": {
-     "spend": 196.01,
+     "spend": 196.02,
      "leads": 52,
      "cpl": 3.77
     },
@@ -188,7 +188,7 @@
      },
      {
       "d": "2026-12-25",
-      "s": 11.13,
+      "s": 11.14,
       "c": 5
      }
     ],
@@ -203,35 +203,35 @@
    "logo": "logos/santo_polvo.png",
    "cor": "#7c3aed",
    "dash": "https://mggastal.github.io/santo_polvo/",
-   "commit": "2026-12-26T08:50:43Z",
+   "commit": "2026-12-26T15:47:55Z",
    "meta": {
     "desde": "2026-01-30",
     "ate": "2026-12-25",
     "ultimo_gasto": "2026-12-25",
     "total": {
-     "spend": 14225.15,
+     "spend": 14225.21,
      "leads": 841,
      "cpl": 16.91,
-     "imp": 1005420
+     "imp": 1005428
     },
     "ref": "2026-12-25",
     "d1": {
-     "spend": 52.5,
+     "spend": 52.56,
      "leads": 3,
-     "cpl": 17.5
+     "cpl": 17.52
     },
     "d7": {
-     "spend": 275.87,
+     "spend": 275.93,
      "leads": 16,
-     "cpl": 17.24
+     "cpl": 17.25
     },
     "d14": {
-     "spend": 553.36,
+     "spend": 553.42,
      "leads": 27,
-     "cpl": 20.49
+     "cpl": 20.5
     },
     "d30": {
-     "spend": 1108.08,
+     "spend": 1108.14,
      "leads": 53,
      "cpl": 20.91
     },
@@ -383,7 +383,7 @@
      },
      {
       "d": "2026-12-25",
-      "s": 52.5,
+      "s": 52.56,
       "c": 3
      }
     ],
@@ -593,7 +593,7 @@
    "logo": "logos/santo_lume.png",
    "cor": "#014BA0",
    "dash": "https://mggastal.github.io/santo_lume/",
-   "commit": "2026-12-26T03:10:59Z",
+   "commit": "2026-12-26T10:24:24Z",
    "meta": {
     "desde": "2025-01-08",
     "ate": "2026-12-08",
@@ -1010,7 +1010,7 @@
    "logo": "logos/santo_bemmequer.png",
    "cor": "#00bfd9",
    "dash": "https://mggastal.github.io/santo_bemmequer/",
-   "commit": "2026-12-26T07:26:12Z",
+   "commit": "2026-12-26T14:58:45Z",
    "meta": {
     "desde": "2026-01-31",
     "ate": "2026-07-31",
@@ -1232,7 +1232,7 @@
    "logo": "",
    "cor": "#2563eb",
    "dash": "https://mggastal.github.io/santo_danielmussi/",
-   "commit": "2026-12-26T05:15:09Z",
+   "commit": "2026-12-26T12:41:42Z",
    "meta": {
     "desde": "2026-07-07",
     "ate": "2026-10-01",
@@ -1622,7 +1622,7 @@
    "logo": "",
    "cor": "#db2777",
    "dash": "https://mggastal.github.io/santo_josi/",
-   "commit": "2026-12-26T05:10:41Z",
+   "commit": "2026-12-26T12:40:16Z",
    "meta": {
     "desde": "2026-03-05",
     "ate": "2026-08-05",
@@ -1817,7 +1817,7 @@
    "logo": "",
    "cor": "#be185d",
    "dash": "https://mggastal.github.io/santo_josicunha/",
-   "commit": "2026-12-26T05:10:18Z",
+   "commit": "2026-12-26T12:40:18Z",
    "meta": {
     "desde": "2026-03-05",
     "ate": "2026-10-01",
@@ -2012,7 +2012,7 @@
    "logo": "logos/santo_miriam.png",
    "cor": "#dc2626",
    "dash": "https://mggastal.github.io/santo_miriam/",
-   "commit": "2026-12-26T03:40:33Z",
+   "commit": "2026-12-26T12:03:13Z",
    "meta": {
     "desde": "2026-09-03",
     "ate": "2026-10-01",
@@ -2402,7 +2402,7 @@
    "logo": "",
    "cor": "#ea580c",
    "dash": "https://mggastal.github.io/santo_girao/",
-   "commit": "2026-12-25T16:09:00Z",
+   "commit": "2026-12-26T15:25:51Z",
    "meta": {
     "desde": "2025-09-16",
     "ate": "2026-08-10",
