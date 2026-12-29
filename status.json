@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-29T13:57:45+00:00",
+ "gerado": "2026-12-29T21:33:00+00:00",
  "clientes": [
   {
    "repo": "santo_mci",
@@ -8,7 +8,7 @@
    "logo": "logos/santo_mci.png",
    "cor": "#EEAD2D",
    "dash": "https://mggastal.github.io/santo_mci/",
-   "commit": "2026-12-29T13:43:00Z",
+   "commit": "2026-12-29T21:20:45Z",
    "meta": {
     "desde": "2026-02-02",
     "ate": "2026-12-28",
@@ -203,7 +203,7 @@
    "logo": "logos/santo_polvo.png",
    "cor": "#7c3aed",
    "dash": "https://mggastal.github.io/santo_polvo/",
-   "commit": "2026-12-29T13:46:42Z",
+   "commit": "2026-12-29T21:24:27Z",
    "meta": {
     "desde": "2026-02-02",
     "ate": "2026-12-28",
@@ -212,7 +212,7 @@
      "spend": 14150.94,
      "leads": 839,
      "cpl": 16.87,
-     "imp": 997878
+     "imp": 997882
     },
     "ref": "2026-12-28",
     "d1": {
@@ -593,7 +593,7 @@
    "logo": "logos/santo_lume.png",
    "cor": "#014BA0",
    "dash": "https://mggastal.github.io/santo_lume/",
-   "commit": "2026-12-29T12:53:13Z",
+   "commit": "2026-12-29T20:53:13Z",
    "meta": {
     "desde": "2025-01-08",
     "ate": "2026-12-08",
@@ -1010,7 +1010,7 @@
    "logo": "logos/santo_bemmequer.png",
    "cor": "#00bfd9",
    "dash": "https://mggastal.github.io/santo_bemmequer/",
-   "commit": "2026-12-29T13:42:45Z",
+   "commit": "2026-12-29T21:20:42Z",
    "meta": {
     "desde": "2026-02-03",
     "ate": "2026-07-31",
@@ -1232,7 +1232,7 @@
    "logo": "",
    "cor": "#2563eb",
    "dash": "https://mggastal.github.io/santo_danielmussi/",
-   "commit": "2026-12-29T01:37:48Z",
+   "commit": "2026-12-29T14:45:52Z",
    "meta": {
     "desde": "2026-07-07",
     "ate": "2026-10-01",
@@ -1622,7 +1622,7 @@
    "logo": "",
    "cor": "#db2777",
    "dash": "https://mggastal.github.io/santo_josi/",
-   "commit": "2026-12-29T01:36:54Z",
+   "commit": "2026-12-29T14:44:46Z",
    "meta": {
     "desde": "2026-03-05",
     "ate": "2026-08-05",
@@ -1817,7 +1817,7 @@
    "logo": "",
    "cor": "#be185d",
    "dash": "https://mggastal.github.io/santo_josicunha/",
-   "commit": "2026-12-29T01:36:55Z",
+   "commit": "2026-12-29T14:45:04Z",
    "meta": {
     "desde": "2026-03-05",
     "ate": "2026-10-01",
@@ -2012,7 +2012,7 @@
    "logo": "logos/santo_miriam.png",
    "cor": "#dc2626",
    "dash": "https://mggastal.github.io/santo_miriam/",
-   "commit": "2026-12-29T01:20:29Z",
+   "commit": "2026-12-29T14:08:40Z",
    "meta": {
     "desde": "2026-09-03",
     "ate": "2026-10-01",
@@ -2402,7 +2402,7 @@
    "logo": "",
    "cor": "#ea580c",
    "dash": "https://mggastal.github.io/santo_girao/",
-   "commit": "2026-12-28T19:37:54Z",
+   "commit": "2026-12-29T16:53:45Z",
    "meta": {
     "desde": "2025-09-16",
     "ate": "2026-08-10",
